@@ -1,0 +1,1 @@
+# Web\n\nداخل web: npm install ثم npm run dev\n

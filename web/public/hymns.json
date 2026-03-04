@@ -1,0 +1,157 @@
+{
+  "meta": {
+    "site_title": "مدرسة بي ثيؤريموس للشمامسه",
+    "site_subtitle": "تصميم وانشاء افرام كرم",
+    "reference_base": "https://stgeorgesaman.com/libraries/hymns-library/occasionsandfeasts/",
+    "data_model": "links-only"
+  },
+  "categories": [
+    {
+      "id": "resurrection_1_39",
+      "name": "من عيد القيامة إلى اليوم 39 من القيامة",
+      "order": 1,
+      "sections": [
+        {
+          "id": "liturgy",
+          "name": "القداس",
+          "hymns": [
+            {
+              "id": "res-heten",
+              "title": "هيتينيات عيد القيامة",
+              "title_coptic": "Ϩⲓⲧⲉⲛ ⲛⲓⲡ̀ⲣⲉⲥⲃⲓⲁ ⲛ̀ⲧⲉ ⲡⲓⲥⲁⲗⲡⲓⲥⲧⲏⲥ",
+              "tags": [
+                "قيامة",
+                "قداس"
+              ],
+              "source_url": "https://stgeorgesaman.com/libraries/hymns-library/occasionsandfeasts/resurrection/liturgy/the-verses-of-the-intercessions-in-ressurection/"
+            },
+            {
+              "id": "res-onemnai",
+              "title": "اونيم ناي",
+              "title_coptic": "Ⲱ̀ ⲛⲓⲙ ⲛⲁⲓ ⲥⲩⲙⲫⲱⲛⲓⲁ",
+              "tags": [
+                "قيامة",
+                "قداس"
+              ],
+              "source_url": "https://stgeorgesaman.com/libraries/hymns-library/occasionsandfeasts/resurrection/liturgy/onemnai/"
+            },
+            {
+              "id": "res-all-heavenly-choruses",
+              "title": "يا كل الصفوف السمائيين",
+              "title_coptic": "",
+              "tags": [
+                "قيامة",
+                "قداس"
+              ],
+              "source_url": "https://stgeorgesaman.com/libraries/hymns-library/occasionsandfeasts/resurrection/liturgy/all-the-heavenly-choruses/"
+            },
+            {
+              "id": "res-pikhristos-aftonf",
+              "title": "المسيح قام من بين الأموات (قبطي)",
+              "title_coptic": "Ⲡⲭ̅ⲥ̅ ⲁϥⲧⲱⲛϥ",
+              "tags": [
+                "قيامة",
+                "قداس"
+              ],
+              "source_url": "https://stgeorgesaman.com/libraries/hymns-library/occasionsandfeasts/resurrection/liturgy/pikhristos-aftonf/"
+            },
+            {
+              "id": "res-gospel-response",
+              "title": "مرد انجيل قداس عيد القيامة",
+              "title_coptic": "Ⲗⲟⲓⲡⲟⲛ ⲁⲩⲕⲁⲩ",
+              "tags": [
+                "قيامة",
+                "قداس",
+                "إنجيل"
+              ],
+              "source_url": "https://stgeorgesaman.com/libraries/hymns-library/occasionsandfeasts/resurrection/liturgy/bible-response/"
+            },
+            {
+              "id": "res-alleluia-150",
+              "title": "الليلويا ومزمور التوزيع الفرايحي",
+              "title_coptic": "Ⲓⲏ̅ⲥ̅ Ⲡⲭ̅ⲥ̅ ...",
+              "tags": [
+                "قيامة",
+                "قداس",
+                "توزيع"
+              ],
+              "source_url": "https://stgeorgesaman.com/libraries/hymns-library/occasionsandfeasts/resurrection/liturgy/alleluiah-and-150-psalm/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ascension_40_49",
+      "name": "من عيد الصعود إلى اليوم 49 من القيامة",
+      "order": 2,
+      "sections": []
+    },
+    {
+      "id": "holy_week",
+      "name": "اسبوع الآلام وسبت النور",
+      "order": 3,
+      "sections": []
+    },
+    {
+      "id": "great_lent",
+      "name": "الصوم الأربعيني المقدس (الصوم الكبير)",
+      "order": 4,
+      "sections": []
+    },
+    {
+      "id": "nativity",
+      "name": "عيد الميلاد",
+      "order": 5,
+      "sections": []
+    },
+    {
+      "id": "theophany",
+      "name": "عيد الغطاس",
+      "order": 6,
+      "sections": []
+    },
+    {
+      "id": "cross",
+      "name": "عيد الصليب",
+      "order": 7,
+      "sections": []
+    },
+    {
+      "id": "nayrouz",
+      "name": "عيد النيروز",
+      "order": 8,
+      "sections": []
+    },
+    {
+      "id": "apostles_fast",
+      "name": "صوم الرسل",
+      "order": 9,
+      "sections": []
+    },
+    {
+      "id": "jonah_fast",
+      "name": "صوم أهل نينوى",
+      "order": 10,
+      "sections": []
+    },
+    {
+      "id": "circumcision",
+      "name": "عيد الختان",
+      "order": 11,
+      "sections": []
+    },
+    {
+      "id": "annunciation",
+      "name": "عيد البشارة",
+      "order": 12,
+      "sections": []
+    },
+    {
+      "id": "nativity_paramoun",
+      "name": "برمون عيد الميلاد",
+      "order": 13,
+      "sections": []
+    }
+  ]
+}
